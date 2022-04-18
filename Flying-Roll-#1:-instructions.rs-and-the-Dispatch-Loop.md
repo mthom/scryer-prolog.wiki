@@ -232,7 +232,9 @@ Beyond generating `Instructions` from template types definitions,
 [proc-macro2](https://docs.rs/proc-macro2/latest/proc_macro2/) family
 of metaprogramming crates. They provide a kind of quasiquotation-based
 syntax expansion similar to that available in the Lisp family of
-programming languages. These functions are:
+programming languages. The functions they're used to generate 
+are simply transformation and property predicate functions primarily used
+by the code generator. They are:
 
 | Function                                            | Function Description                                                                                 |
 |:---------------------------------------------------:|:----------------------------------------------------------------------------------------------------:|
