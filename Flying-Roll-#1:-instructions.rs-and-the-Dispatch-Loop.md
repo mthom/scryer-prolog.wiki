@@ -8,9 +8,9 @@ Introduction
 ============
 
 The aim of this flying roll is to demystify the process by which
-instructions.rs is generated, what "variants" of each instruction are
+`instructions.rs` is generated, what "variants" of each instruction are
 produced, and how they modify the operation of the dispatch loop of
-dispatch.rs. It is also meant to guide Scryer Prolog developers on how
+`dispatch.rs`. It is also meant to guide Scryer Prolog developers on how
 to add new instructions.
 
 Motivation: Instruction Dispatch and Variant Naming
@@ -35,7 +35,7 @@ maintainability is hurt as we now have to maintain several
 This problem is ameliorated by generating both the `Instruction` enum
 and most of its helper functions programmatically, using procedural
 macros from the `instructions_template.rs` module. You may notice from
-perusing the Scryer Prolog source tree that instructions.rs isn't
+perusing the Scryer Prolog source tree that `instructions.rs` isn't
 included anywhere. This is because `instructions_template.rs`
 programmatically generates it at build time (and in fact, isn't
 linked to the Scryer Prolog executable as a runtime module!).
@@ -192,8 +192,8 @@ if self.machine_st.fail {
 A similar pattern is used in cases where the inference count is incremented, of course.
 By definition, `Default`-type variants do not increment it.
 
-Generating instructions.rs
-==========================
+Generating `instructions.rs`
+============================
 
 The atom names and arities of built-in predicates are encoded in the
 `build/instructions_template.rs` source file by annotating the
