@@ -1,4 +1,4 @@
-These work in the present Rust release (1.76) with stable-gnu set to the default in rustup. They'll of course break as the underlying Rust APIs shift with new Rust releases, but that is the reason for posting them here.
+These work in the present Rust release (1.76) with stable-gnu set to the default in rustup. I have them in my .gdbinit to load them automatically upon starting rust-gdb. They'll of course break as the underlying Rust APIs shift with new Rust releases, but that is the reason for posting them here.
 
 #+begin_src gdb
 
