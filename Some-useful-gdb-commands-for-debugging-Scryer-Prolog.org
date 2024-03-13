@@ -27,7 +27,7 @@ define print-scryer-atom
   set $atom_idx = $arg0.index >> 3
 
   if $atom_idx < $STRINGS_len
-    printf "%s\n", scryer_prolog::atom_table::STRINGS[$atom_idx]
+    print scryer_prolog::atom_table::STRINGS[$atom_idx]
   else
     printf "%s\n", $block_base + ($atom_idx - $STRINGS_len) * 8 + 8
   end
