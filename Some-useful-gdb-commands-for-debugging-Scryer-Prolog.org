@@ -32,4 +32,12 @@ define print-scryer-atom
     printf "%s\n", $block_base + ($atom_idx - $STRINGS_len) * 8 + 8
   end
 end
+
+define cell-to-atom-and-arity
+  set $atom_cell = $arg0 as scryer_prolog::atom_table::AtomCell
+  set $atom_and_arity = $atom_cell.get_name_and_arity()
+  set $atom = $atom_and_arity.0
+  print-scryer-atom $atom
+  print $atom_and_arity.1
+end
 #+end_src
