@@ -17,7 +17,7 @@ Motivation: Instruction Dispatch and Variant Naming
 ===================================================
 
 One of the biggest changes of the second iteration of the rebis
-development branch (which have seen been merged into the master
+development branch (which have since been merged into the master
 branch) is the flattening of the instruction dispatch
 loop. Previously, dispatch flowed on the paths set by the tree
 decomposition of the `Line` enum, the predecessor of rebis-dev's
